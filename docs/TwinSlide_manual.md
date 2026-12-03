@@ -5,6 +5,10 @@ Dual Acid Bass Synthesizer for VCV Rack
 
 Version 2.1.7 | 20-09-2026
 
+<!-- repository-only:start -->
+[Web manual](https://eurikon.github.io/TwistedCable/free/twin-slide/manual/)
+<!-- repository-only:end -->
+
 [Expander manual](TwinSlideExpander_manual.md) · [MonoSlide manual](MonoSlide_manual.md)
 
 <img src="img/Twin_Slide.png" class="module-panel" height="380" alt="Twin Slide, Twin Slide Expander and MonoSlide panels">

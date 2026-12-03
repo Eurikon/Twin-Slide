@@ -1,7 +1,7 @@
 # Twin Slide
 
 Dual acid bass synthesizer for VCV Rack with integrated step sequencer, expander and a mono bass voice module.<br />
-[USER MANUAL](docs/TwinSlide_manual.md) · [EXPANDER](docs/TwinSlideExpander_manual.md) · [MONOSLIDE](docs/MonoSlide_manual.md)<br />
+[USER MANUAL](https://eurikon.github.io/TwistedCable/free/twin-slide/manual/) · [EXPANDER](https://eurikon.github.io/TwistedCable/free/twin-slide/manual/expander/) · [MONOSLIDE](https://eurikon.github.io/TwistedCable/free/twin-slide/manual/monoslide/)<br />
 
 ---
 

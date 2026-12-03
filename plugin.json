@@ -8,7 +8,7 @@
     "authorEmail": "",
     "authorUrl": "",
     "pluginUrl": "",
-    "manualUrl": "https://github.com/Eurikon/Twin-Slide/blob/master/docs/TwinSlide_manual.md",
+    "manualUrl": "https://eurikon.github.io/TwistedCable/free/twin-slide/manual/",
     "sourceUrl": "https://github.com/Eurikon/Twin-Slide",
     "donateUrl": "https://buymeacoffee.com/twistedcable",
     "changelogUrl": "",
@@ -22,12 +22,14 @@
         },
         {
             "slug": "TwinSlideExpander",
+            "manualUrl": "https://eurikon.github.io/TwistedCable/free/twin-slide/manual/expander/",
             "name": "TwinSlide Expander",
             "description": "CV/Gate I/O expander for TwinSlide",
             "tags": ["Expander"]
         },
         {
             "slug": "MonoSlide",
+            "manualUrl": "https://eurikon.github.io/TwistedCable/free/twin-slide/manual/monoslide/",
             "name": "MonoSlide",
             "description": "Mono acid bass synthesizer",
             "keywords": "303 bass",
