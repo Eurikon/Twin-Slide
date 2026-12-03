@@ -1,5 +1,13 @@
 # TwinSlide Changelog
 
+### Documentation
+
+- Split the expander and MonoSlide guides into individual manuals, keeping links from the original Twin Slide manual.
+- Documented the expander TRANS input, additive Fine CV and per-track Accent outputs.
+- Corrected the song-mode list, removed obsolete regional tuning advice and fixed the Werckmeister spelling.
+- Added a PNG version of the existing panel illustration, relative documentation links and a site overview for the Twisted Cable Free Plugins catalog.
+- Aligned the README date with the 2.1.7 release documentation.
+
 ## [2.1.7] - 20-09-2026
 
 ### Sequencer and I/O
@@ -127,6 +135,7 @@ Adapted from ImpromptuModular (self-contained, no external dependencies):
 - Full StepAttributes (GATE1, GATE1P, GATE2, SLIDE, TIED, gate modes)
 - Full SeqAttributes (length, run mode, transpose, rotate)
 
+<!-- repository-only:start -->
 ### Files
 
 ```
@@ -150,6 +159,8 @@ TwinSlide/
 │   └── DESIGN.md
 └── CHANGELOG.md
 ```
+
+<!-- repository-only:end -->
 
 ### Panel Debranding
 

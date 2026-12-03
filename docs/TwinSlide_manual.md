@@ -1,9 +1,13 @@
-# Twin Slide - User Manual
+# Twin Slide
 
 **Twisted Cable - Twin Slide**
 Dual Acid Bass Synthesizer for VCV Rack
 
 Version 2.1.7 | 20-09-2026
+
+[Expander manual](TwinSlideExpander_manual.md) · [MonoSlide manual](MonoSlide_manual.md)
+
+<img src="img/Twin_Slide.png" class="module-panel" height="380" alt="Twin Slide, Twin Slide Expander and MonoSlide panels">
 
 ---
 
@@ -151,7 +155,7 @@ Short press cycles through:
 
 **Song Run Modes (9 modes):**
 
-All sequence modes plus:
+Song mode provides FWD, FW2, FW3, FW4, BRN, PEN, PPG, RND, and RN2. REV is available only in sequence mode. The three phrase-repeat modes are:
 
 | Mode | Name | Description |
 |------|------|-------------|
@@ -543,116 +547,17 @@ Older patches retain their saved cent values. If those values do not exactly mat
 
 ## Twin Slide Expander
 
-The 8HP expander provides CV/Gate I/O for external sequencer integration.
+The 8 HP expander connects external pitch, gate, slide, fine-tune and shared transpose signals to Twin Slide, and exposes the internal sequencer signals and per-track Accent outputs.
 
-### Inputs (Override Internal Sequencer)
-
-| Input | Track | Function |
-|-------|-------|----------|
-| CV In | A/B | Pitch CV (1V/oct) |
-| Gate In | A/B | Gate signal |
-| Slide In | A/B | Slide trigger |
-| Fine In | A/B | Fine tune CV |
-
-When an input is connected, it overrides the internal sequencer for that signal.
-
-### Outputs (From Internal Sequencer)
-
-| Output | Track | Function |
-|--------|-------|----------|
-| CV Out | A/B | Pitch CV from sequencer |
-| Gate Out | A/B | Gate from sequencer |
-| Slide Out | A/B | Slide signal from sequencer |
-
-### Connection Indicator
-
-The "LINK" indicator fades from white to amber when connected to the main module.
-
-### Placement
-
-The expander must be placed immediately to the **right** of the main Twin Slide module.
+Read the [Twin Slide Expander manual](TwinSlideExpander_manual.md) for all ports, routing and placement.
 
 ---
 
 ## MonoSlide
 
-MonoSlide is a standalone 13HP 303 synth voice designed for external sequencing.
+MonoSlide is the standalone 13 HP synth voice for external CV/Gate/Slide sequencing.
 
-### Overview
-
-MonoSlide provides the complete Twin Slide synthesis engine in a compact format, accepting external CV/Gate/Slide signals. It includes all synthesis parameters with full CV control.
-
-### Panel Layout
-
-**Top Section (Large Knobs):**
-- **VCF** - Filter cutoff frequency
-- **ENV** - Envelope modulation depth
-- **DEC** - Envelope decay time
-
-**Display Area:**
-- Waveform switch (Saw/Square)
-- Waveform symbol indicator
-- Parameter display (shows last touched knob)
-- Connection status indicators
-
-**Middle Section (Small Knobs):**
-- **DRV** - Filter drive/saturation
-- **ACC** - Accent intensity
-- **RES** - Filter resonance
-- **FINE** - Fine tune (±700 cents)
-- **LEVEL** - Output level
-
-### Inputs
-
-**Parameter CV Inputs:**
-
-| Input | Function |
-|-------|----------|
-| VCF | Cutoff CV modulation |
-| ENV | Envelope mod CV |
-| DEC | Decay CV modulation |
-| DRV | Drive CV modulation |
-| ACC | Accent CV modulation |
-| FINE | Fine tune CV (±1V = ±700 cents) |
-| LEVEL | Level CV modulation |
-
-**Main Inputs:**
-
-| Input | Function |
-|-------|----------|
-| CV | Pitch CV (1V/oct) |
-| GATE | Gate signal (triggers envelope) |
-| SLIDE | Slide trigger (enables portamento) |
-
-### Output
-
-| Output | Function |
-|--------|----------|
-| OUT | Audio output |
-
-### Expert Mode
-
-Access via context menu → **Expert Mode**
-
-| Parameter | Range | Default | Description |
-|-----------|-------|---------|-------------|
-| VCF Range | -1 to 0 | 0 | Filter frequency range shift |
-| Decay Speed | -1 to +1 | 0 | Decay multiplier (6x to 2x) |
-| Sustain | 0-100% | 0% | Envelope sustain level |
-| Release | 0-100% | 0% | Release time (21-500 ms) |
-| Blend | 0-100% | 0% | Saw/square crossfade |
-| Slide Time | 0-100 ms | 37.5 ms | Portamento duration |
-
-### Visual Feedback
-
-**Parameter Display:**<br />
-Shows the name and value of the last touched knob.
-
-**Waveform Symbol:**<br />
-Animated indicator showing current oscillator waveform with smooth crossfade.
-
-**Connection Indicators:**<br />
-Shows "√ CV" and "√ GATE" when respective inputs are connected (hidden when Slide is connected to reduce visual clutter).
+Read the [MonoSlide manual](MonoSlide_manual.md) for controls, modulation inputs and Expert Mode.
 
 ---
 
@@ -746,9 +651,9 @@ Combine with clock division for even more complex rhythmic interplay:
 ### Microtuning Tips
 
 - **Just Intonation** sounds best in one key; avoid modulation
-- **Werkmeister III** allows key changes with historical character
+- **Werckmeister III** allows key changes with historical character
 - Small **Master Tune** adjustments (±5 Hz) can help blend with other instruments
-- Arabic and Persian presets work well with appropriate scales in the Pattern Generator
+- Just Intonation maps are rooted on C; transposing the sequence does not move that tuning root
 
 ---
 

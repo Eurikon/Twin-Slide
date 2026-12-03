@@ -1,19 +1,19 @@
 # Twin Slide
 
-Dual acid bass synthesizer for VCV Rack with integrated step sequencer, expander and a mono bass voice module.</br>
-[USER MANUAL](/docs/TwinSlide_manual.md)</br>
+Dual acid bass synthesizer for VCV Rack with integrated step sequencer, expander and a mono bass voice module.<br />
+[USER MANUAL](docs/TwinSlide_manual.md) · [EXPANDER](docs/TwinSlideExpander_manual.md) · [MONOSLIDE](docs/MonoSlide_manual.md)<br />
 
 ---
 
 ## Overview
 
 **Twisted Cable - Twin Slide**
-is a dual acid bass synthesizer module for VCV Rack, featuring twin sequencers driving twin synth voices. </br></br>
-![TwinSlide](/docs/img/Twin_Slide.heic)
-</br></br>
-The design builds upon the proven Phrase Seq 32 from ImpromptuModular.</br>
-Modified to two parallel tracks inside each sequence, enabling simultaneous dual-voice (and/or duophonic) playback.</br>
-And the Open303 source code for the bass synth, based on circuit-accurate modelling.</br></br>
+is a dual acid bass synthesizer module for VCV Rack, featuring twin sequencers driving twin synth voices. <br /><br />
+![TwinSlide](docs/img/Twin_Slide.png)
+<br /><br />
+The design builds upon the proven Phrase Seq 32 from ImpromptuModular.<br />
+Modified to two parallel tracks inside each sequence, enabling simultaneous dual-voice (and/or duophonic) playback.<br />
+And the Open303 source code for the bass synth, based on circuit-accurate modelling.<br /><br />
 
 ```
 Song → Phrases → Sequences → [Track A + Track B] → Steps (16 each)
@@ -29,7 +29,7 @@ Main module containing dual 16-step sequencers and dual synth voices.
 - 32 sequences, each containing 2 tracks x 16 steps
 - Independent track length (1-16 steps per track)
 - Independent run modes per track (FWD, REV, PPG, PEN, BRN, RND, RN2)
-- Song mode with 9 run modes (adds FW2, FW3, FW4 repeat patterns)
+- Song mode with 9 run modes (FWD, FW2, FW3, FW4, BRN, PEN, PPG, RND, RN2; no REV)
 - Per-step attributes: Gate, Probability, Slide, Accent, Tie, Condition
 - 12 gate types with advanced gate modes
 - Transpose (±24 semitones) and Rotate (±16 steps) per track
@@ -63,6 +63,7 @@ Main module containing dual 16-step sequencers and dual synth voices.
 - Sustain: Hold envelope at target level (0-100%)
 - Release: Release time (21ms original to 500ms)
 - Blend: Saw/square waveform crossfade (0-100%)
+- Bass Comp: Preserve low-end content by adjusting filter feedback highpass
 
 **Acid Pattern Generator (via context menu):**<br />
 Randomize Track submenu with configurable pattern generation:
@@ -92,8 +93,10 @@ CV/Gate I/O expander for external sequencer integration.
 - Gate Input/Output
 - Slide Input/Output
 - Fine CV Input
+- Accent Output
 
 **Features:**
+- Shared TRANS input transposes both internal synth voices at 1V/oct
 - Bidirectional communication with main module
 - Link indicator (amber when connected)
 - Override internal sequencer with external CV/Gate
@@ -212,7 +215,7 @@ See [LICENSE.md](LICENSE.md) for full license text.
 ---
 
 **Version**: 2.1.7<br />
-**Date**: 03-03-2026<br />
+**Date**: 20-09-2026<br />
 **Author**: Latif Karoumi
 
 **Copyright 2025 Twisted Cable. Licensed under GPL-3.0-or-later.**
