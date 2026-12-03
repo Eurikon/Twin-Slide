@@ -3,7 +3,7 @@
 **Twisted Cable - Twin Slide**
 Dual Acid Bass Synthesizer for VCV Rack
 
-Version 2.1.7 | 20-09-2026
+Version 2.1.8 | 03-12-2026
 
 <!-- repository-only:start -->
 [Web manual](https://eurikon.github.io/TwistedCable/free/twin-slide/manual/)

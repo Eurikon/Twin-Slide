@@ -214,8 +214,8 @@ See [LICENSE.md](LICENSE.md) for full license text.
 
 ---
 
-**Version**: 2.1.7<br />
-**Date**: 20-09-2026<br />
+**Version**: 2.1.8<br />
+**Date**: 03-12-2026<br />
 **Author**: Latif Karoumi
 
 **Copyright 2025 Twisted Cable. Licensed under GPL-3.0-or-later.**

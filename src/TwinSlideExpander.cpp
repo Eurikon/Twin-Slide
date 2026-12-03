@@ -135,7 +135,7 @@ struct TwinSlideExpander : Module {
 
 struct ControlLabel : Widget {
 	std::string text;
-	ControlLabel(std::string t) : text(t) {}
+	ControlLabel(const std::string& t) : text(t) {}
 	void draw(const DrawArgs& args) override {
 		std::shared_ptr<Font> font = APP->window->loadFont(asset::plugin(pluginInstance, "res/fonts/Sono/static/Sono_Proportional-Medium.ttf"));
 		if (!font) return;

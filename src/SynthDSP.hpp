@@ -488,7 +488,7 @@ struct MipMappedWaveTable303 {
 		int na = std::abs(numPositions);
 		while (na > length)
 			na -= length;
-		double* tmp = new double[na];
+		double* tmp = new double[na]();
 		if (numPositions < 0) {
 			std::memcpy(tmp, buffer, na * sizeof(double));
 			std::memmove(buffer, &buffer[na], (length - na) * sizeof(double));

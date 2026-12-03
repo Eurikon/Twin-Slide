@@ -2,7 +2,7 @@
 
 **Twisted Cable — Twin Slide**
 
-Version 2.1.7 | 20-09-2026
+Version 2.1.8 | 03-12-2026
 
 <svg class="module-panel" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Twin Slide Expander panel" viewBox="1934 0 468 1488" width="120" height="380"><image href="img/Twin_Slide.png" width="3224" height="1488"></image></svg>
 

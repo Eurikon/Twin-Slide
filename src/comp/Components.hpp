@@ -217,6 +217,9 @@ struct IMBigKnobInf : Rogan1SWhite {
 struct TrimpotSmall : app::SvgKnob {
 	widget::SvgWidget* bg;
 
+	TrimpotSmall(const TrimpotSmall&) = delete;
+	TrimpotSmall& operator=(const TrimpotSmall&) = delete;
+
 	TrimpotSmall() {
 		minAngle = -0.83 * M_PI;
 		maxAngle = 0.83 * M_PI;

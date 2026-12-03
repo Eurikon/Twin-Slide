@@ -47,7 +47,7 @@ static const NVGcolor displayColOn = nvgRGB(0xaf, 0xd2, 0x2c);
 
 struct ClockMaster {// should not need to have mutex since only menu driven
 	int64_t id = -1;
-	bool resetClockOutputsHigh;
+	bool resetClockOutputsHigh = false;
 	
 	void setAsMaster(int64_t _id, bool _resetClockOutputsHigh) {
 		id = _id,

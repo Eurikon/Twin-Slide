@@ -1,12 +1,16 @@
 # TwinSlide Changelog
 
-### Documentation
+## [2.1.8] - 03-12-2026
 
-- Split the expander and MonoSlide guides into individual manuals, keeping links from the original Twin Slide manual.
-- Documented the expander TRANS input, additive Fine CV and per-track Accent outputs.
-- Corrected the song-mode list, removed obsolete regional tuning advice and fixed the Werckmeister spelling.
-- Added a PNG version of the existing panel illustration, relative documentation links and a site overview for the Twisted Cable Free Plugins catalog.
-- Aligned the README date with the 2.1.7 release documentation.
+### Manual update
+
+- Updated manual links to the Twisted Cable website.
+- Revised the Twin Slide manual and added separate Twin Slide Expander and MonoSlide guides.
+
+### Fixed
+
+- Resolved static-analysis warnings in wavetable scratch storage, clock state and UI widgets.
+- Corrected build flags so C++17 is applied after Rack’s default standard.
 
 ## [2.1.7] - 20-09-2026
 

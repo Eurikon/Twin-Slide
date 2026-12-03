@@ -170,7 +170,7 @@ struct MonoSlide : Module {
 
 struct ControlLabel : Widget {
 	std::string text;
-	ControlLabel(std::string t) : text(t) {}
+	ControlLabel(const std::string& t) : text(t) {}
 	void draw(const DrawArgs& args) override {
 		std::shared_ptr<Font> font = APP->window->loadFont(asset::plugin(pluginInstance, "res/fonts/Sono/static/Sono_Proportional-Medium.ttf"));
 		if (!font) return;
@@ -458,6 +458,9 @@ struct TrackingKnob : TBase {
 // MSBigKnob - custom big knob using plugin's SVGs
 struct MSBigKnob : app::SvgKnob {
 	widget::SvgWidget* bg;
+
+	MSBigKnob(const MSBigKnob&) = delete;
+	MSBigKnob& operator=(const MSBigKnob&) = delete;
 
 	MSBigKnob() {
 		minAngle = -0.75 * M_PI;

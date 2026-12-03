@@ -2402,9 +2402,7 @@ struct TwinSlideWidget : ModuleWidget {
 		int lastNum = -1;// -1 means timedout; >= 0 means we have a first number potential, if ever second key comes fast enough
 		clock_t lastTime = 0;
 		
-		SequenceDisplayWidget() {
-			fontPath = std::string(asset::plugin(pluginInstance, "res/fonts/Segment14.ttf"));
-		}
+		SequenceDisplayWidget() : fontPath(asset::plugin(pluginInstance, "res/fonts/Segment14.ttf")) {}
 
 
 		void onHoverKey(const event::HoverKey& e) override {
@@ -3325,7 +3323,7 @@ struct TwinSlideWidget : ModuleWidget {
 		// Control label widget (white text with black outline)
 		struct ControlLabel : Widget {
 			std::string text;
-			ControlLabel(std::string t) : text(t) {}
+			ControlLabel(const std::string& t) : text(t) {}
 			void draw(const DrawArgs& args) override {
 				std::shared_ptr<Font> font = APP->window->loadFont(asset::plugin(pluginInstance, "res/fonts/Sono/static/Sono_Proportional-Medium.ttf"));
 				if (!font) return;
@@ -3362,8 +3360,8 @@ struct TwinSlideWidget : ModuleWidget {
 				nvgFillColor(args.vg, nvgRGBA(0xe6, 0xb0, 0x60, 0x80));
 				float dotR = 0.5f;
 				float spacing = 2.0f;
-				for (float dy = spacing * 0.5f; dy < box.size.y; dy += spacing) {
-					for (float dx = spacing * 1.5f; dx < box.size.x - spacing; dx += spacing) {
+				for (int dy = 1; dy < box.size.y; dy += 2) {
+					for (int dx = 3; dx < box.size.x - spacing; dx += 2) {
 						nvgBeginPath(args.vg);
 						nvgCircle(args.vg, dx, dy, dotR);
 						nvgFill(args.vg);
